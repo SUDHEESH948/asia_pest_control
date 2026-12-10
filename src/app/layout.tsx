@@ -1,15 +1,15 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Asia Power Pest Control | Powerful Protection. Peaceful Living.",
+  title: "Pest Control & Termite Treatment in Thrissur | Asia Power",
   description:
-    "Professional pest control and specialized termite treatment for homes, offices and commercial properties across Kerala.",
+    "Asia Power Pest Control Service in Thanniyam, Thrissur offers termite treatment and pest management for homes and businesses in Kerala.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en">
+    <html lang="en-IN">
       <body>{children}</body>
     </html>
   );
