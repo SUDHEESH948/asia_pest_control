@@ -259,7 +259,7 @@ export default function Home() {
         </a>
         <a
           className="floating-social-link is-facebook"
-          href="https://www.facebook.com/share/1emPGKq4hm/"
+          href="https://www.facebook.com/share/1EWukU5shA/"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Follow Asia Power Pest Control on Facebook"
